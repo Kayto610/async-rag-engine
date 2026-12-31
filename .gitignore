@@ -1,0 +1,11 @@
+# Python environment & bytecode cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variabels & secret
+.env
+
+# IDE & OS metadata
+.vscode/
+.DS_Store
